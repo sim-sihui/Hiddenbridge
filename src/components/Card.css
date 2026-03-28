@@ -1,0 +1,99 @@
+.card {
+  width: 70px;
+  height: 100px;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #ffffff, #f0f0f0);
+  border: 2px solid #d0d0d0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  user-select: none;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.card:hover:not(.card--disabled) {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.card--selected {
+  transform: translateY(-12px) !important;
+  border-color: #ffd700 !important;
+  box-shadow: 0 8px 24px rgba(255, 215, 0, 0.4) !important;
+}
+
+.card--disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.card--red {
+  color: #dc2626;
+}
+
+.card--black {
+  color: #1a1a2e;
+}
+
+.card--small {
+  width: 50px;
+  height: 72px;
+  font-size: 0.8em;
+}
+
+.card--small .card__suit-large {
+  font-size: 1.4em;
+}
+
+.card--facedown {
+  width: 70px;
+  height: 100px;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #1a3a5c, #0d253f);
+  border: 2px solid #2a5a8c;
+  background-image: 
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 5px,
+      rgba(255, 255, 255, 0.03) 5px,
+      rgba(255, 255, 255, 0.03) 10px
+    );
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.card__corner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  padding: 4px 6px;
+}
+
+.card__corner--bottom {
+  transform: rotate(180deg);
+}
+
+.card__rank {
+  font-size: 0.95em;
+  font-weight: 700;
+}
+
+.card__suit {
+  font-size: 0.75em;
+}
+
+.card__center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.card__suit-large {
+  font-size: 1.8em;
+}
